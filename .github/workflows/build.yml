@@ -1,0 +1,202 @@
+name: Build APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  # Нативный OpenVPN собирается долго (OpenSSL из исходников), поэтому результат кешируется
+  openvpn-native:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - id: cache
+        uses: actions/cache@v4
+        with:
+          path: native-out
+          key: openvpn-native-${{ hashFiles('native/CMakeLists.txt', 'native/build-openvpn.sh') }}
+          restore-keys: openvpn-native-
+
+      - id: check
+        name: Need rebuild?
+        run: |
+          stamp=$(cat native/CMakeLists.txt native/build-openvpn.sh | sha256sum | cut -c1-16)
+          have=$(cat native-out/.stamp 2>/dev/null || echo legacy)
+          if [ -f native-out/arm64-v8a/libovpnexec.so ] && { [ "$have" = "$stamp" ] || [ "$have" = legacy ]; }; then
+            echo "rebuild=false" >> $GITHUB_OUTPUT
+          else
+            echo "rebuild=true" >> $GITHUB_OUTPUT
+          fi
+          echo "stamp=$stamp" >> $GITHUB_OUTPUT
+
+      - name: Build OpenVPN for Android
+        if: steps.check.outputs.rebuild == 'true'
+        run: |
+          sudo apt-get install -y ninja-build >/dev/null 2>&1 || true
+          set +e
+          bash native/build-openvpn.sh native-out 2>&1 | tee native.log
+          status=${PIPESTATUS[0]}
+          if [ $status -ne 0 ]; then
+            grep -E 'error:|Error|CMake Error|FAILED' -A3 native.log | head -40 | while IFS= read -r l; do echo "::error title=OpenVPN native::$l"; done
+            exit $status
+          fi
+
+      - name: Report
+        run: |
+          echo "${{ steps.check.outputs.stamp }}" > native-out/.stamp
+          echo "::notice title=OpenVPN native::$(cd native-out && find . -name '*.so' -printf '%p %s; ')"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: openvpn-native
+          path: native-out
+
+  # WireGuard внутри приложения: wireguard-go + gVisor через gomobile (тоже кешируется)
+  wgnet:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - id: cache
+        uses: actions/cache@v4
+        with:
+          path: wgnet-out
+          key: wgnet-${{ hashFiles('native/wgnet/**') }}
+
+      - uses: actions/setup-go@v5
+        if: steps.cache.outputs.cache-hit != 'true'
+        with:
+          go-version: '1.24'
+          cache: false
+
+      - name: Build wgnet.aar
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          set -e
+          mkdir -p wgnet-out
+          cd native/wgnet
+          go mod tidy
+          go install golang.org/x/mobile/cmd/gomobile@latest
+          go install golang.org/x/mobile/cmd/gobind@latest
+          go get golang.org/x/mobile/bind
+          export ANDROID_NDK_HOME="$ANDROID_NDK_LATEST_HOME"
+          gomobile init
+          set +e
+          gomobile bind -target=android/arm64,android/arm,android/amd64 -androidapi 26 -trimpath -ldflags="-s -w" \
+            -o ../../wgnet-out/wgnet.aar . 2>&1 | tee ../../wgnet.log
+          status=${PIPESTATUS[0]}
+          if [ $status -ne 0 ]; then
+            grep -vE '^\s*$' ../../wgnet.log | tail -30 | while IFS= read -r l; do echo "::error title=wgnet::$l"; done
+            exit $status
+          fi
+
+      - name: Report
+        run: echo "::notice title=wgnet::$(ls -la wgnet-out | tr '\n' ' ')"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wgnet
+          path: wgnet-out
+
+  build:
+    needs: [openvpn-native, wgnet]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0   # история нужна для списка изменений в релизе
+
+      - name: Get OpenVPN native libs
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: openvpn-native
+          path: app/src/main/jniLibs
+
+      - name: Get WireGuard library
+        uses: actions/download-artifact@v4
+        with:
+          name: wgnet
+          path: app/libs
+
+      - name: Check OpenVPN libs
+        run: |
+          if ls app/src/main/jniLibs/*/libovpnexec.so >/dev/null 2>&1; then
+            echo "::notice title=OpenVPN::нативная часть включена в APK"
+          else
+            echo "::warning title=OpenVPN::нативная часть не собралась — APK без OpenVPN"
+          fi
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      # Ключ подписи — из секретов репозитория (RACKLY_KEYSTORE = base64 от .jks, RACKLY_KEY_PASSWORD)
+      - name: Signing key
+        env:
+          KEYSTORE_B64: ${{ secrets.RACKLY_KEYSTORE }}
+          KEY_PASSWORD: ${{ secrets.RACKLY_KEY_PASSWORD }}
+        run: |
+          if [ -n "$KEYSTORE_B64" ]; then
+            echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/rackly.jks"
+            echo "::add-mask::$KEY_PASSWORD"
+            { echo "RACKLY_KEYSTORE_FILE=$RUNNER_TEMP/rackly.jks"; echo "RACKLY_KEY_PASSWORD=$KEY_PASSWORD"; } >> "$GITHUB_ENV"
+          elif [ -f app/rackly.jks ] && [ -f .signing.env ]; then
+            echo "RACKLY_KEYSTORE_FILE=$PWD/app/rackly.jks" >> "$GITHUB_ENV"
+            cat .signing.env >> "$GITHUB_ENV"
+          else
+            echo "::warning title=Подпись::ключа нет — APK будет с отладочной подписью и не опубликуется"
+          fi
+
+      - name: Build release APK
+        run: |
+          chmod +x gradlew
+          set +e
+          ./gradlew assembleRelease --no-daemon 2>&1 | tee build.log
+          status=${PIPESTATUS[0]}
+          if [ $status -ne 0 ]; then
+            grep -E '^e: |error:|What went wrong|ERROR' -A2 build.log | head -40 | while IFS= read -r l; do echo "::error::$l"; done
+            exit $status
+          fi
+          cp app/build/outputs/apk/release/*.apk Rackly.apk
+
+      - name: Verify APK
+        run: |
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          echo "::notice title=Подпись::$("$BT/apksigner" verify --verbose Rackly.apk 2>&1 | grep -vi warning | tr '\n' ' ')"
+          echo "::notice title=Манифест::$("$BT/aapt2" dump badging Rackly.apk 2>&1 | grep -E '^(package|minSdkVersion|sdkVersion|targetSdkVersion)' | tr '\n' ' ')"
+          echo "::notice title=Размер::$(du -h Rackly.apk | cut -f1)"
+          "$BT/apksigner" verify Rackly.apk
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          # Публикуем только APK с постоянным ключом Rackly — иначе обновление поверх не встанет
+          CERT=$("$BT/apksigner" verify --print-certs Rackly.apk | grep -m1 'certificate SHA-256 digest' | awk '{print $NF}')
+          if [ "$CERT" != "7d060e6337516c9da357e38871a3c4ae62cb9e7c4cb28f1665b175e4a08984fd" ]; then
+            echo "::error title=Подпись::APK подписан не ключом Rackly ($CERT) — релиз не публикуется. Добавьте секреты RACKLY_KEYSTORE и RACKLY_KEY_PASSWORD."
+            exit 1
+          fi
+          TAG="v$("$BT/aapt2" dump badging Rackly.apk | grep -oP "versionName='\K[^']+")"
+          PREV=$(git tag -l 'v*' --sort=-creatordate | head -1)
+          {
+            echo "Что нового:"
+            if [ -n "$PREV" ]; then git log --no-merges --pretty='- %s' "$PREV"..HEAD | head -25; else git log --no-merges --pretty='- %s' -10; fi
+            echo
+            echo "Установка: скачайте Rackly.apk. Если Rackly уже стоит — Настройки → Обновления."
+          } > notes.md
+          gh release create "$TAG" Rackly.apk \
+            --title "Rackly $TAG" \
+            --notes-file notes.md \
+            --latest

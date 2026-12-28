@@ -1,0 +1,1279 @@
+\n\nОтвет: 	\n\nResponse: 
+\n(демо-режим: команда принята, но на настоящем сервере ничего не выполнялось)	\n(demo mode: command accepted, but nothing ran on a real server)
+\n[код выхода 	\n[exit code 
+\n[код выхода: 	\n[exit code: 
+\n[остановлено]\n	\n[stopped]\n
+\n[прервано по таймауту 	\n[interrupted by timeout 
+\n[соединение с подом оборвалось: 	\n[connection to the pod dropped: 
+\nЕдиницы: 	\nUnits: 
+\nОшибка: 	\nError: 
+\nСверьте на сервере: ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub	\nCheck on the server: ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub
+\r\n[2m--- подключение ---[0m\r\n	\r\n[2m--- connecting ---[0m\r\n
+\r\n[соединение с подом оборвалось: 	\r\n[connection to the pod dropped: 
+[1mДемо-терминал Rackly[0m — без настоящего сервера.\r\n	[1mRackly demo terminal[0m — no real server.\r\n
+   ядер: 	   cores: 
+  (эта машина)	  (this machine)
+  недоступен	  unavailable
+ (без ключей и паролей)	 (without keys and passwords)
+ (по колонке подсветки)	 (by the highlighted column)
+ (показаны первые 300)	 (first 300 shown)
+ (порог 	 (threshold 
+ (пороги из Grafana)	 (thresholds from Grafana)
+ }} по паролю один раз и допишу ключ в ~/.ssh/authorized_keys. Пароль не сохраняется.	 }} with the password once and add the key to ~/.ssh/authorized_keys. The password is not saved.
+ }}, пороги: 	 }}, thresholds: 
+ · автообновление	 · auto-refresh
+ · внешний 	 · external 
+ · внимание 	 · warning 
+ · выполнено 	 · completed 
+ · готово 	 · ready 
+ · идёт 	 · running 
+ · ключей 	 · keys 
+ · метрик нет (metrics-server)	 · no metrics (metrics-server)
+ · ошибок 	 · errors 
+ · пиров: 	 · peers: 
+ · порт 	 · port 
+ · последний запуск 	 · last run 
+ · работают 	 · running 
+ · рестартов 	 · restarts 
+ · с ошибкой 	 · failed 
+ · строк 	 · rows 
+ · через 	 · via 
+ · ⏸ на паузе	 · ⏸ paused
+ · ⏸ приостановлен	 · ⏸ suspended
+ Б). 	 B). 
+ Б, отправлено 	 B, sent 
+ Добавить панель	 Add panel
+ Подробности: 	 Details: 
+ Проверьте, что это адрес сервера внутри WireGuard и что SSH слушает на нём.	 Check that this is the server address inside WireGuard and that SSH listens on it.
+ Туннель сообщает: 	 Tunnel says: 
+ алертов	 alerts
+ без ключей и паролей.	 without keys and passwords.
+ в кластере…	 in the cluster…
+ в поде: 	 in pod: 
+ возобновлён	 resumed
+ д	 d
+ д 	 d 
+ д назад	 d ago
+ дашборда 	 of dashboard 
+ за 	 in 
+ закрыт или в нём ещё нет релизов. Пока скачивайте APK по ссылке вручную.	 is private or has no releases yet. Download the APK from the link for now.
+ заполнен на 	 is full at 
+ и 	 and 
+ и ещё 	 and 
+ из 	 of 
+ команд).	 commands).
+ мин	 min
+ мин назад	 min ago
+ мин. Первая — прямо сейчас.	 min. The first one runs right now.
+ мс	 ms
+ на паузе	 paused
+ на сервере — 	 on the server — 
+ на сервере — открывать порт VNC наружу не нужно.	 on the server — no need to expose the VNC port.
+ на телефоне занят другим приложением — выберите другой	 on the phone is used by another app — pick another one
+ назад	 ago
+ не входит в AllowedIPs (	 is not in AllowedIPs (
+ не на связи больше 10 мин	 offline for more than 10 min
+ не найден	 not found
+ не найден — проверьте имя и порт (кнопка «Найти Prometheus» подберёт).	 not found — check the name and port («Find Prometheus» will pick them).
+ не отвечает.	 does not respond.
+ не открывается	 does not open
+ не подключиться: 	 cannot connect: 
+ недоступен (таймаут)	 unreachable (timeout)
+ остановлен	 stopped
+ перезапускается	 restarting
+ приостановлен	 suspended
+ пропущен: 	 skipped: 
+ рядов из 	 series out of 
+ с	 s
+ с назад	 s ago
+ с назад), но SSH на 	 s ago), but SSH on 
+ с.	 s.
+ с]	 s]
+ серверах?	 servers?
+ серверов	 servers
+ скачана	 downloaded
+ снят с паузы	 unpaused
+ удалён	 deleted
+ удалён — контроллер создаст новый	 deleted — the controller will create a new one
+ ч	 h
+ ч 	 h 
+ ч назад	 h ago
+ — открыт обычный SSH	 — opened plain SSH
+ — это 	 — this is 
+% · диск 	% · disk 
+(демо) готово	(demo) done
+(демо) сценарий выполняется понарошку\n\n	(demo) the scenario runs for pretend\n\n
+(не base64)	(not base64)
+(пусто)	(empty)
+(пустой вывод)	(empty output)
+) })} назад	) })} ago
+) — отправьте текстом, а на другом телефоне используйте «Импорт из буфера обмена».	) — send it as text and use «Import from clipboard» on the other phone.
+))} назад	))} ago
+). Откройте на сервере UDP 60000–61000 или выключите mosh в настройках сервера	). Open UDP 60000–61000 on the server or turn mosh off in the server settings
+)} (код 	)} (code 
+)} · ключей 	)} · keys 
+)}. Лучше поменяйте порт в источнике.	)}. Better change the port in the source.
+)}» — удалите блок или импортируйте заново	)}» — delete the block or import it again
++ Добавить источник	+ Add source
++ Колонка	+ Column
++ Новый	+ New
++ Проброс порта	+ Port forward
+, из них живых 	, alive: 
+, кластеров: 	, clusters: 
+, колонки: 	, columns: 
+, пультов: 	, boards: 
+, строк 	, rows 
+, строк: 	, rows: 
+, сценариев: 	, scenarios: 
+, шорткатов: 	, shortcuts: 
+. В ней ключи и пароли — храните файл и пароль отдельно.	. It contains keys and passwords — keep the file and the password separately.
+. Его порты: 	. Its ports: 
+. Запрос, единицы и пороги берутся из Grafana; ниже можно их переопределить.	. Query, units and thresholds come from Grafana; you can override them below.
+. Нужен режим без пароля или с обычным VNC-паролем.	. Use passwordless mode or a regular VNC password.
+. Перед установкой проверяется подпись: поставить можно только Rackly, подписанный тем же ключом.	. The signature is checked before installing: only Rackly signed with the same key can be installed.
+. Попробуйте «Сохранить через sudo»	. Try «Save with sudo»
+. Серверы и настройки сохранятся.	. Servers and settings will be kept.
+. Укажите в источнике порт сервиса (первое число).	. Use the service port (the first number) in the source.
+.conf из файла	.conf from file
+.ovpn из файла	.ovpn from file
+1 мин	1 min
+127.0.0.1 — сам сервер; можно адрес в его сети	127.0.0.1 — the server itself; or an address in its network
+15 мин	15 min
+5 мин	5 min
+: всё в порядке	: all good
+: неверный ключ (нужна строка base64 из 44 символов)	: invalid key (needs a 44-character base64 string)
+: новые поды сюда не попадут	: new pods won't be scheduled here
+: размещение разрешено	: scheduling allowed
+: реплик 	: replicas 
+: соединение отклонено	: connection refused
+: строк 	: rows 
+; первый: 	; first: 
+API ответил 	API responded 
+APK подписан другим ключом — Android не поставит его поверх. Установка отменена.	The APK is signed with a different key — Android won't install it over this one. Installation cancelled.
+Android не дал создать VPN — разрешите его для Rackly.	Android did not allow creating a VPN — allow it for Rackly.
+Android спросит разрешение устанавливать приложения из Rackly — включите его и вернитесь назад, установка продолжится.	Android will ask to allow installing apps from Rackly — turn it on and go back, the installation will continue.
+Bash по умолчанию (или своя строка #!). {{имя}} — спросить значение перед запуском.	Bash by default (or your own #! line). {{name}} — ask for a value before running.
+CPU подов	Pod CPU
+Docker не найден или нет прав (нужен root, группа docker или sudo без пароля).	Docker not found or no permission (needs root, the docker group or passwordless sudo).
+Exec в под	Exec into pod
+GitHub временно ограничил запросы, попробуйте позже	GitHub is rate limiting requests, try again later
+GitHub ответил 	GitHub responded 
+Grafana не приняла токен (401). Создайте сервисный аккаунт с ролью Viewer: Administration → Service accounts → Add token.	Grafana rejected the token (401). Create a service account with the Viewer role: Administration → Service accounts → Add token.
+Grafana ответила 	Grafana responded 
+HTTPS (самоподписанный сертификат — нормально)	HTTPS (a self-signed certificate is fine)
+IP внутри туннеля или домен	IP inside the tunnel or a domain
+IP пода	Pod IP
+Jobs этого расписания	Jobs of this schedule
+Kubernetes не нашёл, куда отправить запрос: 	Kubernetes found nowhere to send the request: 
+Kubernetes не ответил за 25 с	Kubernetes did not respond in 25 s
+Kubernetes не принял учётные данные (401). 	Kubernetes rejected the credentials (401). 
+Kubernetes ответил 	Kubernetes responded 
+OpenVPN (встроенный)	OpenVPN (built-in)
+OpenVPN закрыл управление до подключения.	OpenVPN closed management before connecting.
+OpenVPN не подключился за 	OpenVPN did not connect within 
+OpenVPN остановился (	OpenVPN stopped (
+OpenVPN отключён из уведомления	OpenVPN turned off from the notification
+OpenVPN просит «	OpenVPN asks for «
+Prometheus вернул не JSON: 	Prometheus returned non-JSON: 
+Prometheus ответил 	Prometheus responded 
+QR-код	QR code
+Rackly заблокирован	Rackly is locked
+Rackly завершился с ошибкой	Rackly crashed
+Rackly подключится к выбранному серверу (с его ключом и VPN), а оттуда — к этому по адресу и порту выше. Так работает ssh -J.	Rackly connects to the selected server (with its key and VPN), and from there to this one at the address and port above. Like ssh -J.
+Rackly проверяет серверы	Rackly is checking servers
+Rackly: не удалось открыть 	Rackly: could not open 
+Rows/Root — JSONata или путь	Rows/Root — JSONata or a path
+SSH подключён 	SSH connected 
+SSH подключён через 	SSH connected via 
+SSH разорван: 	SSH disconnected: 
+SSH-туннель	SSH tunnel
+Tests by Originator (из Grafana)	Tests by Originator (from Grafana)
+VNC (через SSH-туннель)	VNC (via SSH tunnel)
+VNC в контейнере	VNC in a container
+VNC идёт через Kubernetes port-forward к порту контейнера — Service и Ingress не нужны.	VNC goes through Kubernetes port-forward to the container port — no Service or Ingress needed.
+VNC идёт через SSH-туннель к 127.0.0.1:	VNC goes through an SSH tunnel to 127.0.0.1:
+VNC отказал: 	VNC refused: 
+VNC прислал прямоугольник за пределами экрана	VNC sent a rectangle outside the screen
+VNC просит пароль — укажите его в настройках сервера.	VNC asks for a password — set it in the server settings.
+VNC-сервер закрыл соединение	The VNC server closed the connection
+VNC: соединение оборвалось	VNC: connection dropped
+VPN этого сервера не используется, когда выбран бастион — сеть обеспечивает бастион.	This server's VPN is not used when a bastion is selected — the bastion provides the network.
+WireGuard не получил ответа от сервера (Endpoint 	WireGuard got no response from the server (Endpoint 
+WireGuard отключён из уведомления	WireGuard turned off from the notification
+WireGuard: поднимаю туннель внутри приложения	WireGuard: starting the tunnel inside the app
+WireGuard: туннель закрыт	WireGuard: tunnel closed
+ZRLE: неизвестная подкодировка 	ZRLE: unknown subencoding 
+[Interface]: нет Address	[Interface]: no Address
+[Interface]: нет PrivateKey	[Interface]: no PrivateKey
+[Peer]: нет PublicKey	[Peer]: no PublicKey
+docker logs --tail 100 {{контейнер}}	docker logs --tail 100 {{container}}
+echo 'Скачиваю rackly-mcp…'\ncurl -fsSL -o rackly-mcp.tar.gz 	echo 'Downloading rackly-mcp…'\ncurl -fsSL -o rackly-mcp.tar.gz 
+glsa_… (или логин:пароль)	glsa_… (or login:password)
+http://grafana.monitoring.svc.cluster.local или https://grafana.example.com	http://grafana.monitoring.svc.cluster.local or https://grafana.example.com
+kubectl exec -n {{namespace}} {{pod}} -- {{команда}}	kubectl exec -n {{namespace}} {{pod}} -- {{command}}
+kubectl не найден или нет доступа к кластеру.	kubectl not found or no access to the cluster.
+mcp.example.com — иначе адрес по IP через sslip.io	mcp.example.com — otherwise an IP-based address via sslip.io
+mosh не работает через промежуточный сервер — обычный SSH	mosh doesn't work through a bastion — plain SSH
+mosh-server не запустился: 	mosh-server did not start: 
+mosh: UDP-сессия на порту 	mosh: UDP session on port 
+mosh: сервер не отвечает по UDP (порт 	mosh: the server does not respond over UDP (port 
+rackly-mcp позволяет писать в обычном чате Claude «проверь состояние серверов» — Claude сам выполнит команды на ваших серверах. 	rackly-mcp lets you type «check my servers» in a regular Claude chat — Claude runs the commands on your servers itself. 
+sudo -n systemctl restart {{сервис}}	sudo -n systemctl restart {{service}}
+sudo без пароля недоступен	passwordless sudo is not available
+systemd недоступен.	systemd is not available.
+wg не установлен на сервере.	wg is not installed on the server.
+} за 	} in 
+} — открыть вывод	} — open output
+}, дашбордов доступно: 	}, dashboards available: 
+}, использован порт сервиса 	}, used service port 
+}, получено 	}, received 
+«127.0.0.1» — сам сервер. Можно указать и другой хост в его сети, например 192.168.1.10.	«127.0.0.1» is the server itself. You can also set another host in its network, e.g. 192.168.1.10.
+«Добавить» — к текущим (совпадающие обновятся). «Заменить всё» — удалит то, чего нет в копии.	«Add» — to the current ones (matching ones get updated). «Replace all» — removes what is not in the backup.
+«Прописать ключ» добавит ключ rackly-mcp на отмеченные серверы через ваши подключения Rackly. Затем нажмите «Сохранить» — 	«Install key» adds the rackly-mcp key to the selected servers through your Rackly connections. Then tap «Save» — 
+«Чтение» — только диагностика. «Изменения» — Claude может выполнять любые команды (в Claude держите их на подтверждении). 	«Read» — diagnostics only. «Changes» — Claude may run any command (keep them on approval in Claude). 
+» в namespace «	» in namespace «
+» в имени — впишите вручную	» in the name — enter it manually
+» до 	» to 
+» завершён, код 	» finished, code 
+» запущен	» started
+» не найден	» not found
+» не найден.	» not found.
+» нет готовых подов	» has no ready pods
+» нет готовых подов (Endpoints пуст): поды не запущены, не Ready или selector сервиса не совпадает с метками подов.	» has no ready pods (Endpoints empty): pods are not running, not Ready, or the service selector doesn't match pod labels.
+» нет порта 	» has no port 
+» нет портов	» has no ports
+» сам подключается через другой сервер — поддерживается только один промежуточный сервер	» itself connects through another server — only one bastion is supported
+» удалён	» deleted
+» — он отключится.	» — it will disconnect.
+» — проверьте интернет и имя сервера	» — check the internet and the server name
+» — такой способ входа пока не поддерживается.	» — this sign-in method is not supported yet.
+Авто 5 с	Auto 5 s
+Адрес	Address
+Адрес API	API address
+Адрес Grafana	Grafana address
+Адрес коннектора:	Connector address:
+Адрес на сервере	Address on the server
+Адрес с 	Address from 
+Адрес со стороны сервера	Address as seen by the server
+Адрес — как этот сервер видит остальные (например, IP внутри WireGuard).	Address — how this server sees the others (e.g. an IP inside WireGuard).
+Активные подключения	Active connections
+Алерты	Alerts
+Аптайм	Uptime
+Аптайм на всех серверах	Uptime on all servers
+Б	B
+Б/с	B/s
+Базовый URL	Base URL
+Бастион «	Bastion «
+Без имени	Untitled
+Без ключей, паролей и VPN (чтобы поделиться)	Without keys, passwords and VPN (to share)
+Без пароля копию не открыть — его нельзя восстановить.	The backup can't be opened without the password — it can't be recovered.
+Без разрешения на уведомления предупреждения не придут.	Without notification permission no warnings will arrive.
+Безопасность	Security
+Блок	Block
+Буфер обмена пуст	Clipboard is empty
+В Claude: Настройки → Коннекторы → + → этот адрес. На странице Rackly MCP введите код подключения.	In Claude: Settings → Connectors → + → this address. On the Rackly MCP page enter the pairing code.
+В kubeconfig нет контекстов	No contexts in kubeconfig
+В дашборде нет панелей с данными	The dashboard has no panels with data
+В демо-кластере нет настоящих портов	The demo cluster has no real ports
+В кластере нет адреса server	The cluster has no server address
+В командах можно писать переменные: kubectl logs {{pod}} — значение спросится перед запуском.	Commands can contain variables: kubectl logs {{pod}} — the value is asked before running.
+В контейнере должен слушать VNC-сервер (x11vnc, tigervnc, образы вроде dorowu/ubuntu-desktop-lxde-vnc). 	A VNC server must listen in the container (x11vnc, tigervnc, images like dorowu/ubuntu-desktop-lxde-vnc). 
+В контейнере нет оболочки sh (образ distroless/scratch). Терминал, файлы и сценарии в нём недоступны — выберите другой контейнер пода.\n\n	The container has no sh shell (distroless/scratch image). Terminal, files and scenarios are unavailable — pick another container of the pod.\n\n
+В конфиге нет строки «remote» с адресом сервера.	The config has no «remote» line with the server address.
+В приложении ключи от ваших серверов.	The app holds the keys to your servers.
+В этой сборке Rackly нет OpenVPN — установите свежую версию из Releases.	This Rackly build has no OpenVPN — install a fresh version from Releases.
+ВАШ_ЮЗЕР ALL=(root) NOPASSWD: /usr/bin/wg show *	YOUR_USER ALL=(root) NOPASSWD: /usr/bin/wg show *
+Веб-панели	Web panels
+Веб-панель	Web panel
+Версия 	Version 
+Взять у сервера	Take from server
+Вид	View
+Виджет	Widget
+Включить блокировку	Enable lock
+Владелец	Owner
+Вместе с группой удалятся все вложенные шорткаты (	All nested shortcuts will be deleted with the group (
+Возобновить расписание	Resume schedule
+Войду на 	I'll sign in to 
+Восстановить	Restore
+Восстановить?	Restore?
+Восстановлено из копии	Restored from backup
+Восстановлено из копии (заменено всё)	Restored from backup (everything replaced)
+Время строк	Row time
+Все подключения Claude к этому серверу будут сброшены. Чтобы подключиться снова, понадобится новый код.	All Claude connections to this server will be reset. A new code will be needed to connect again.
+Все поды	All pods
+Все серверы	All servers
+Все серверы (и новые тоже)	All servers (including new ones)
+Все серверы, кластеры, шорткаты, сценарии, пульты и настройки одним файлом под паролем — для переезда на новый телефон или чтобы поделиться набором серверов.	All servers, clusters, shortcuts, scenarios, boards and settings in one password-protected file — to move to a new phone or share a set of servers.
+Всего 	Total 
+Вставить из буфера	Paste from clipboard
+Всё спокойно — ни одного алерта.	All quiet — no alerts.
+Вход в VNC не удался: 	VNC sign-in failed: 
+Вход по отпечатку или PIN	Fingerprint or PIN sign-in
+Вход через exec/auth-provider (aws, gke, oidc) не поддерживается — нужен kubeconfig с токеном или клиентским сертификатом.	Sign-in via exec/auth-provider (aws, gke, oidc) is not supported — a kubeconfig with a token or client certificate is needed.
+Выберите источник	Choose a source
+Выберите сервер	Choose a server
+Выберите сервер в настройках блока (✎)	Choose a server in the block settings (✎)
+Выбирать при запуске	Choose at launch
+Вывод разбирается в таблицу: JSON-массив объектов, CSV или колонки через пробелы с заголовком в первой строке (df, docker ps, kubectl get…).	The output is parsed into a table: a JSON array of objects, CSV or space-separated columns with a header line (df, docker ps, kubectl get…).
+Выключить блокировку	Disable lock
+Выполнить	Run
+Выполнить на 	Run on 
+Выполняется…	Running…
+Выше	Up
+ГБ	GB
+ГБ/с	GB/s
+Где искать	Where to look
+Где находится	Location
+Готовлю «	Preparing «
+Готово	Done
+График	Chart
+График (PromQL)	Chart (PromQL)
+График из API	Chart from API
+Группа	Group
+Группу (папку)	Group (folder)
+Да	Yes
+Данные по колонкам ({"a":[…],"b":[…]})	Columnar data ({"a":[…],"b":[…]})
+Дашбордов не найдено	No dashboards found
+Двоичный файл — сохраните его на телефон	Binary file — save it to the phone
+Действия	Actions
+Демо-API	Demo API
+Демо-Grafana	Demo Grafana
+Демо-Prometheus	Demo Prometheus
+Демо-кластер	Demo cluster
+Демо-пульт	Demo board
+Демо-рабочий стол	Demo desktop
+Демо-рабочий стол: можно потрогать жесты, клавиатуру и окно поверх других приложений.	Demo desktop: try gestures, the keyboard and the window over other apps.
+Демо-сервер	Demo server
+Демо-файл Rackly.\nОткройте, поправьте и сохраните — изменения живут, пока открыто приложение.\n	Rackly demo file.\nOpen, edit and save — changes live while the app is open.\n
+Деплойменты	Deployments
+Диагностика	Diagnostics
+Диагностика пода	Pod diagnostics
+Диск заполнен больше чем на 	Disk is fuller than 
+Диски	Disks
+Диски и inode	Disks and inodes
+Диски сервера	Server disks
+Для источника Grafana используйте «Из Grafana» — панели целиком	For a Grafana source use «From Grafana» — whole panels
+Для сервиса в кластере укажите путь (/api/stats), а не полный адрес	For an in-cluster service enter a path (/api/stats), not a full address
+Добавить	Add
+Добавить (	Add (
+Добавить демо-сервер	Add demo server
+Добавить источник	Add source
+Добавьте первый сервер: адрес, пользователь и приватный SSH-ключ.	Add your first server: address, user and private SSH key.
+Добавьте свой kubeconfig — тот же, с которым работает kubectl на компьютере (~/.kube/config). 	Add your kubeconfig — the same one kubectl uses on your computer (~/.kube/config). 
+Добавьте сервер в Rackly	Add the server to Rackly
+Доверять новому ключу	Trust the new key
+Долгое нажатие на рабочем столе → Виджеты → Rackly. Виджет показывает результаты фоновой проверки, поэтому включите мониторинг.	Long-press the home screen → Widgets → Rackly. The widget shows background check results, so turn monitoring on.
+Домен (необязательно)	Domain (optional)
+Доступна версия 	Version available: 
+Единицы	Units
+Если API кластера доступен только из сети сервера или через его WireGuard — выберите «через сервер».\n\n	If the cluster API is reachable only from the server's network or via its WireGuard — choose «via server».\n\n
+Если VNC ещё не настроен на сервере	If VNC is not set up on the server yet
+Если mosh недоступен, откроется обычный SSH.	If mosh is unavailable, plain SSH opens.
+Если «меньше — хуже» (например, свободное место), укажите жёлтый порог больше красного.	If «lower is worse» (e.g. free space), set the yellow threshold above the red one.
+Если сервер отвечает по адресу без туннеля (дома в той же сети) — подключаться так. Вне дома VPN включится сам.	If the server answers without the tunnel (at home on the same network) — connect that way. Away from home the VPN turns on by itself.
+Если уведомления не приходят, разрешите Rackly работать в фоне: Настройки телефона → Приложения → Rackly → Батарея → «Без ограничений».	If notifications don't arrive, let Rackly run in the background: phone Settings → Apps → Rackly → Battery → «Unrestricted».
+Ещё	More
+Ещё раз	Again
+Журнал	Log
+Журнал команд	Command log
+Журнал подключений	Connection log
+Журнал пуст: Claude ещё ничего не выполнял.	The log is empty: Claude hasn't run anything yet.
+Жёлтый от	Yellow from
+Заголовки (необязательно)	Headers (optional)
+Заголовок	Title
+Загружено	Uploaded
+Загрузить файл сюда	Upload a file here
+Загрузка…	Loading…
+Закрываю соединение (	Closing the connection (
+Закрыть	Close
+Закрыть VNC	Close VNC
+Закрыть сессию	Close session
+Заменить всё	Replace all
+Заполнен WireGuard — будет использоваться он, а не OpenVPN.	WireGuard is set — it will be used instead of OpenVPN.
+Запрет скриншотов и записи экрана, в списке недавних приложений — пустое окно. Окно VNC «картинка в картинке» тоже будет скрыто.	Blocks screenshots and screen recording; the recent apps list shows a blank window. The VNC picture-in-picture window will be hidden too.
+Запретить размещение (cordon)	Disable scheduling (cordon)
+Запрос	Query
+Запрос можно скопировать из панели Grafana («Edit» → запрос). $__rate_interval, $__interval и $__range подставятся сами, свои переменные ($namespace…) замените значениями.	You can copy the query from a Grafana panel («Edit» → query). $__rate_interval, $__interval and $__range are filled in automatically; replace your own variables ($namespace…) with values.
+Запросов в секунду	Requests per second
+Запросы	Requests
+Запросы по подам	Requests by pod
+Запуск «	Starting «
+Запускаю демо-рабочий стол…	Starting the demo desktop…
+Запуск…	Starting…
+Запустить	Run
+Запустить на 	Run on 
+Запустить сейчас	Run now
+Здесь появятся команды, которые вы вводите в терминале.	Commands you type in the terminal will appear here.
+Знаков	Decimals
+Значение 	Value 
+И ещё 	And 
+Из Grafana	From Grafana
+Изменения	Changes
+Изменить	Edit
+Изменить (JSON)	Edit (JSON)
+Изменить блок	Edit block
+Импорт: из буфера обмена	Import: from clipboard
+Импорт: сканировать QR	Import: scan QR
+Импортировано команд: 	Commands imported: 
+Импортировано сценариев: 	Scenarios imported: 
+Исправлено: 	Fixed: 
+История команд	Command history
+Источник данных	Data source
+Источник: Grafana	Source: Grafana
+Источник: HTTP API	Source: HTTP API
+Источники	Sources
+Источники данных	Data sources
+Ищу 	Looking for 
+К списку	To the list
+КБ	KB
+КБ/с	KB/s
+Кадров: 	Frames: 
+Как часто	How often
+Какие серверы проверять	Which servers to check
+Касание — клик · удержание — правый клик · провести пальцем — перетаскивание · двумя пальцами — масштаб и сдвиг. 	Tap — click · hold — right click · drag — drag · two fingers — zoom and pan. 
+Кластер	Cluster
+Кластер для контекста 	Cluster for context 
+Кластер источника «	The cluster of source «
+Кластер удалён	Cluster deleted
+Ключ в .ovpn зашифрован — укажите пароль OpenVPN в настройках сервера.	The key in the .ovpn is encrypted — set the OpenVPN password in the server settings.
+Ключ добавлен в ~/.ssh/authorized_keys пользователя 	Key added to ~/.ssh/authorized_keys of user 
+Ключ хоста изменился! Если вы не переустанавливали сервер — это может быть подмена.	The host key has changed! If you didn't reinstall the server, this may be an impersonation.
+Ключи	Keys
+Кнопка: запуск на серверах	Button: run on servers
+Когда и почему подключались и обрывались SSH и VPN. Если что-то отваливается — скопируйте и пришлите.	When and why SSH and VPN connected and dropped. If something keeps failing — copy and send it.
+Код	Code
+Код действует 10 минут и только один раз.	The code is valid for 10 minutes and only once.
+Код для Claude	Code for Claude
+Код скопирован	Code copied
+Колонка времени	Time column
+Колонка значения	Value column
+Колонки (необязательно — иначе все)	Columns (optional — otherwise all)
+Колонки значений через запятую	Value columns, comma-separated
+Колонок: 	Columns: 
+Команд слишком много для одного QR (	Too many commands for one QR (
+Команда	Command
+Команда в поде не завершилась за 	The command in the pod did not finish within 
+Команда или скрипт	Command or script
+Команда не выполнилась, соединение мёртвое: 	The command failed, the connection is dead: 
+Команда помечена как требующая подтверждения — проверьте перед запуском:	The command is marked as requiring confirmation — check it before running:
+Команда: 	Command: 
+Команду	Command
+Коннектор Claude	Claude connector
+Контейнер 	Container 
+Контейнер не найден или ещё не запущен.\n\n	Container not found or not started yet.\n\n
+Контейнеры	Containers
+Контекст 	Context 
+Конфиг .ovpn	.ovpn config
+Конфиг .ovpn, необязательно	.ovpn config, optional
+Конфиг WireGuard	WireGuard config
+Копировать	Copy
+Копировать адрес	Copy address
+Копировать показанное	Copy shown
+Копия от 	Backup from 
+Копия сохранена	Backup saved
+Корень — объект, а не массив (одна строка)	The root is an object, not an array (one row)
+Красный от	Red from
+Лимиты	Limits
+Логи	Logs
+Логи 	Logs 
+Логи контейнера	Container logs
+Логи пода	Pod logs
+Логи прошлого запуска	Previous run logs
+Логи прошлого запуска (быстро)	Previous run logs (quick)
+Логин VPN	VPN login
+Логин и пароль — если сервер их спрашивает (auth-user-pass) или ключ в .ovpn зашифрован.	Login and password — if the server asks for them (auth-user-pass) or the key in the .ovpn is encrypted.
+Любой API с JSON, CSV или XML — как плагин Infinity. Вставьте адрес (например «Base URL» источника Infinity в Grafana): 	Any API with JSON, CSV or XML — like the Infinity plugin. Paste the address (e.g. the «Base URL» of the Infinity source in Grafana): 
+МБ	MB
+МБ/с	MB/s
+Маршрут 	Route 
+Масштаб: 	Scale: 
+Масштаб…	Scale…
+Метки	Labels
+Можно несколько строк. {{имя}} — спросить значение при запуске.	Multiple lines allowed. {{name}} — ask for a value at launch.
+Монитор	Monitor
+Мониторинг — демо	Monitoring — demo
+На каких серверах	On which servers
+На каких серверах выполнить?	Run on which servers?
+На сервере нет mosh-server — установите: sudo apt install mosh	mosh-server is not installed on the server — install it: sudo apt install mosh
+На сервере никто не слушает этот порт VNC. Запущен ли VNC-сервер? (	Nothing listens on this VNC port on the server. Is the VNC server running? (
+Наберите текст — он появится ниже	Type text — it will appear below
+Нагрузка: 	Load: 
+Нажмите на экран — появится точка	Tap the screen — a dot will appear
+Нажмите сюда, чтобы печатать	Tap here to type
+Назад	Back
+Название	Name
+Название пульта	Board name
+Найдено: 	Found: 
+Найти	Find
+Найти Grafana	Find Grafana
+Найти Prometheus	Find Prometheus
+Найти файл	Find file
+Найти файл…	Find file…
+Например id_ed25519. Хранится зашифрованным в Android Keystore.	For example id_ed25519. Stored encrypted in Android Keystore.
+Напрямую	Direct
+Настройки	Settings
+Не найдено (404): 	Not found (404): 
+Не нашёл сервисов с «	No services found with «
+Не открыть: 	Cannot open: 
+Не подключился (	Did not connect (
+Не подключился через 	Did not connect via 
+Не прочитать файл: 	Cannot read the file: 
+Не сохранилось: 	Not saved: 
+Не удалось записать ключ: 	Could not write the key: 
+Не удалось запустить VPN-сервис OpenVPN	Could not start the OpenVPN VPN service
+Не удалось защитить сокет OpenVPN	Could not protect the OpenVPN socket
+Не удалось найти адрес Endpoint «	Could not resolve Endpoint address «
+Не удалось обновить	Update failed
+Не удалось опросить: 	Could not poll: 
+Не удалось поднять WireGuard: 	Could not start WireGuard: 
+Не удалось показать уведомление о подключении: 	Could not show the connection notification: 
+Не удалось прочитать client-key-data	Could not read client-key-data
+Не удалось прочитать код	Could not read the code
+Не удалось расшифровать ключ — проверьте пароль от ключа.	Could not decrypt the key — check the key passphrase.
+Не удалось скачать: 	Download failed: 
+Не удалось создать файл в «Загрузках»	Could not create the file in «Downloads»
+Не удалось сохранить: 	Could not save: 
+Неверный VNC-пароль	Wrong VNC password
+Неверный адрес API: 	Invalid API address: 
+Неверный пароль или файл повреждён	Wrong password or the file is damaged
+Неизвестное сообщение VNC: 	Unknown VNC message: 
+Неизвестный тип источника	Unknown source type
+Неизвестный формат копии	Unknown backup format
+Неподдерживаемая защита VNC 	Unsupported VNC security 
+Неподдерживаемая защита VNC: 	Unsupported VNC security: 
+Неподдерживаемая кодировка VNC: 	Unsupported VNC encoding: 
+Нет	No
+Нет данных за этот период	No data for this period
+Нет данных — включите фоновый мониторинг в настройках Rackly	No data — turn on background monitoring in Rackly settings
+Нет данных — запрос ничего не вернул	No data — the query returned nothing
+Нет доступа (403): у токена нет прав на этот дашборд или источник данных.	Access denied (403): the token has no rights to this dashboard or data source.
+Нет поднятых интерфейсов.	No interfaces up.
+Нет прав (403): 	Forbidden (403): 
+Нет прав на `wg show`. Подключайтесь под root или добавьте в sudoers:\n	No permission for `wg show`. Connect as root or add to sudoers:\n
+Нет прав на прокси сервисов (services/proxy) в 	No permission for the service proxy (services/proxy) in 
+Нет раздела [Peer]	No [Peer] section
+Нет рядов времени — переключите вид на «Таблица» (✎)	No time series — switch the view to «Table» (✎)
+Нет событий	No events
+Нет совпадений	No matches
+Нет строк за этот период	No rows for this period
+Нет строк — проверьте путь до данных (Rows/Root)	No rows — check the path to the data (Rows/Root)
+Нет такой папки: 	No such folder: 
+Нет файла	No file
+Нет числовых значений	No numeric values
+Нет числовых колонок для графика (колонки: 	No numeric columns for a chart (columns: 
+Нечем открыть такой файл	No app can open this file
+Ниже	Down
+Ничего не найдено	Nothing found
+Новая веб-панель	New web panel
+Новая группа	New group
+Новая команда	New command
+Новая папка	New folder
+Новые версии берутся из релизов github.com/	New versions come from the releases at github.com/
+Новый блок	New block
+Новый кластер	New cluster
+Новый отпечаток: 	New fingerprint: 
+Новый проброс	New port forward
+Новый пульт	New board
+Новый сервер	New server
+Новый сценарий	New scenario
+Нода	Node
+Ноды	Nodes
+Нужен токен сервисного аккаунта: Administration → Users and access → Service accounts → Add → роль Viewer → Add token.	A service account token is needed: Administration → Users and access → Service accounts → Add → Viewer role → Add token.
+Нужно разрешение на VPN	VPN permission needed
+Нужно разрешить Rackly создавать VPN — это встроенный OpenVPN.	Rackly must be allowed to create a VPN — this is the built-in OpenVPN.
+ОЗУ	RAM
+ОС	OS
+Обзор	Overview
+Обновить	Refresh
+Обновить систему (apt)	Update the system (apt)
+Обновление	Update
+Обновления	Updates
+Обновлять раз в, секунд (0 — вручную)	Refresh every, seconds (0 — manual)
+Образ	Image
+Обслуживание	Maintenance
+Общие заголовки (необязательно)	Common headers (optional)
+Общий путь (необязательно)	Common path (optional)
+Обычный .ovpn со встроенными сертификатами. Через туннель пойдёт только трафик Rackly.	A regular .ovpn with embedded certificates. Only Rackly traffic goes through the tunnel.
+Один OpenVPN одновременно — это ограничение Android	One OpenVPN at a time — an Android limitation
+Остановить	Stop
+Остановить (0 реплик)	Stop (0 replicas)
+Остановлено	Stopped
+Ответ не JSON: 	Response is not JSON: 
+Отдельный рабочий стол:\n  sudo apt install tigervnc-standalone-server\n  vncserver -localhost yes :0\n\n	A separate desktop:\n  sudo apt install tigervnc-standalone-server\n  vncserver -localhost yes :0\n\n
+Откл. OpenVPN	OpenVPN off
+Откл. WireGuard	WireGuard off
+Отключение	Disconnecting
+Отключение всего из уведомления	Everything turned off from the notification
+Отключить	Disconnect
+Отключить Claude	Disconnect Claude
+Отключить Claude?	Disconnect Claude?
+Отключить OpenVPN	Turn off OpenVPN
+Отключить VPN	Turn off VPN
+Отключить WireGuard	Turn off WireGuard
+Отключить всё	Turn off everything
+Открыть	Open
+Открыть журнал	Open log
+Открыть копию	Open backup
+Отмена	Cancel
+Отметьте другие серверы — на эту машину ключ не нужен.	Select other servers — this machine doesn't need the key.
+Отправить	Send
+Отправить текстом	Send as text
+Отсканируйте в Rackly: Шорткаты → ⋮ → Импорт: сканировать QR.	Scan in Rackly: Shortcuts → ⋮ → Import: scan QR.
+Очистить	Clear
+Ошибка	Error
+Ошибка Kubernetes	Kubernetes error
+Ошибка OpenVPN	OpenVPN error
+Ошибка VPN	VPN error
+Ошибка WireGuard	WireGuard error
+Ошибка в WireGuard-конфиге	Error in the WireGuard config
+Ошибка в конфиге	Error in the config
+Ошибка входа	Sign-in error
+Ошибка обработки «	Error processing «
+Ошибка: 	Error: 
+Ошибка: API ответил HTTP 	Error: API responded HTTP 
+Ошибки 5xx	5xx errors
+Память	Memory
+Память занята больше чем на 	Memory is used by more than 
+Панели Grafana как есть: дашборды и запросы панелей (Prometheus, Infinity, Loki…) выполняет сама Grafana. 	Grafana panels as they are: dashboards and panel queries (Prometheus, Infinity, Loki…) are run by Grafana itself. 
+Панели больше нет в дашборде «	The panel is no longer in dashboard «
+Панели из Grafana	Panels from Grafana
+Панели, которые слушают только внутри сервера (localhost), открываются здесь через тот же SSH-туннель — наружу ничего открывать не нужно.	Panels that listen only inside the server (localhost) open here through the same SSH tunnel — nothing needs to be exposed.
+Панель 	Panel 
+Панель №	Panel #
+Папка	Folder
+Папка 	Folder 
+Пароль	Password
+Пароль VNC	VNC password
+Пароль VNC (если есть)	VNC password (if any)
+Пароль VPN	VPN password
+Пароль для копии	Backup password
+Пароль копии	Backup password
+Пароль от ключа (если есть)	Key passphrase (if any)
+Пароль пользователя на сервере	User password on the server
+Пауза выкатки	Pause rollout
+Передаются только названия и команды. Ключи, серверы и WireGuard-конфиги не передаются.	Only names and commands are shared. Keys, servers and WireGuard configs are not.
+Перезагрузить	Reboot
+Перезапустить	Restart
+Перезапустить (rollout restart)	Restart (rollout restart)
+Перезапустить (удалить под)	Restart (delete pod)
+Перезапустить (удалить) под?	Restart (delete) the pod?
+Перезапустить сервис	Restart service
+Переименовать	Rename
+Перейти по пути…	Go to path…
+Переменные Grafana: ${__from}, ${__to} (мс), ${__from:date:seconds}, ${__from:date:iso}, $__interval, ${__range_s} — подставятся по выбранному периоду.	Grafana variables: ${__from}, ${__to} (ms), ${__from:date:seconds}, ${__from:date:iso}, $__interval, ${__range_s} — filled in for the selected period.
+Переменные {{имя}} спросятся перед запуском.	{{name}} variables are asked before running.
+Переподключаюсь…	Reconnecting…
+Переподключить	Reconnect
+Период для ${__from} / ${__to}	Period for ${__from} / ${__to}
+Период по умолчанию	Default period
+Пиры WireGuard	WireGuard peers
+Плитка	Stat
+Плитка из API	Stat from API
+Плитка-показатель (PromQL)	Stat tile (PromQL)
+По CPU	By CPU
+По namespace	By namespace
+По имени	By name
+По одному в строке «Имя: значение». Хранятся в зашифрованном виде.	One per line «Name: value». Stored encrypted.
+По памяти	By memory
+По рестартам	By restarts
+По этому порту отвечает не VNC-сервер	This port is not answered by a VNC server
+Повторить	Retry
+Повторить упавшие	Retry failed
+Под 	Pod 
+Поддерживается только «dev tun», а не «	Only «dev tun» is supported, not «
+Поделиться	Share
+Поделиться (QR)	Share (QR)
+Поделиться CSV	Share CSV
+Поделиться «	Share «
+Поделиться всеми	Share all
+Поделиться шорткатами	Share shortcuts
+Поделиться этой папкой	Share this folder
+Подключаюсь к VNC через SSH…	Connecting to VNC via SSH…
+Подключаюсь к VNC через port-forward…	Connecting to VNC via port-forward…
+Подключение к 	Connecting to 
+Подключение…	Connecting…
+Подключено: 	Connected: 
+Подключить	Connect
+Подключить VNC	Connect VNC
+Поднять VNC в поде	Start VNC in the pod
+Поднять его можно сценарием «VNC в поде» на вкладке «Сценарии».	You can start it with the «VNC in pod» scenario on the «Scenarios» tab.
+Подпись проверена: это Rackly с тем же ключом. Нажмите «Установить» в окне Android.	Signature verified: this is Rackly with the same key. Tap «Install» in the Android dialog.
+Подпись ряда (как в Grafana)	Series legend (like in Grafana)
+Подробно	Details
+Подробно (JSON)	Details (JSON)
+Подсветить колонку по порогам	Highlight column by thresholds
+Подсветить колонку порогами (необязательно)	Highlight column by thresholds (optional)
+Подтвердите действие	Confirm the action
+Подтвердите, что это вы	Confirm it's you
+Поды	Pods
+Поды за сервисом	Pods behind the service
+Поды на ноде	Pods on the node
+Позже	Later
+Поиск	Search
+Поиск дашборда	Search dashboards
+Поиск: имя, статус, нода…	Search: name, status, node…
+Пока нет. Добавьте Prometheus — из кластера Kubernetes или с сервера.	None yet. Add Prometheus — from a Kubernetes cluster or a server.
+Пока ничего не включено.	Nothing is enabled yet.
+Пока пусто	Empty for now
+Пока пусто. Добавьте панель — например, Grafana на порту 3000.	Empty for now. Add a panel — e.g. Grafana on port 3000.
+Показано 	Shown 
+Показать значения	Show values
+Показать остановленные	Show stopped
+Показать секрет 	Show secret 
+Полная диагностика сервера	Full server diagnostics
+Получить файл со встроенными сертификатами: kubectl config view --raw --minify --flatten	Get a file with embedded certificates: kubectl config view --raw --minify --flatten
+Пользователь	User
+Попробовать на демо-кластере	Try the demo cluster
+Попробовать на демо-пульте	Try the demo board
+Попробовать на демо-сервере	Try the demo server
+Попробуйте: uptime, df -h, free -h, kubectl get pods, docker ps, clear\r\n\r\n	Try: uptime, df -h, free -h, kubectl get pods, docker ps, clear\r\n\r\n
+Пороги цвета применяются к колонке из поля «Подсветить колонку».	Color thresholds apply to the column from «Highlight column».
+Порт	Port
+Порт 	Port 
+Порт VNC	VNC port
+Порт VNC в контейнере	VNC port in the container
+Порт и пароль VNC — в настройках сервера (кнопка ✎ сверху).	VNC port and password are in the server settings (✎ button at the top).
+Порт на сервере	Port on the server
+Порт на телефоне	Port on the phone
+Порт сервера становится доступен на телефоне как 127.0.0.1:порт — им могут пользоваться другие приложения (клиент БД, браузер, Redis-клиент). 	The server port becomes available on the phone as 127.0.0.1:port — other apps can use it (DB client, browser, Redis client). 
+Порты	Ports
+Поток логов закрыт	Log stream closed
+Поток: 	Stream: 
+Почистить Docker	Clean up Docker
+Правка объекта целиком (как kubectl edit). Поле resourceVersion не трогайте.	Edit the whole object (like kubectl edit). Don't touch resourceVersion.
+Предупреждать, если пир, который был на связи, пропал больше чем на 10 минут.	Warn if a peer that was online disappears for more than 10 minutes.
+При сворачивании приложения картинка остаётся в маленьком окне.	When the app is minimized the picture stays in a small window.
+Приватный ключ	Private key
+Применить	Apply
+Приостановить расписание	Suspend schedule
+Проблемы на серверах	Server problems
+Проброс	Forward
+Проверить	Test
+Проверить обновления	Check for updates
+Проверить подключение	Test connection
+Проверить сейчас	Check now
+Проверка включена: раз в 	Checking enabled: every 
+Проверка запущена — результат придёт уведомлением, если есть проблемы.	Check started — you'll get a notification if there are problems.
+Проверьте Endpoint и что UDP-порт WireGuard открыт. Дома роутер может не пускать на свой внешний адрес — 	Check the Endpoint and that the WireGuard UDP port is open. At home the router may not allow its own external address — 
+Проверяется в фоне вместе с серверами	Checked in the background together with servers
+Проверять при запуске	Check at launch
+Проверять серверы и присылать уведомления	Check servers and send notifications
+Проверяю…	Checking…
+Прописать ключ	Install key
+Пропустить	Skip
+Процесс OpenVPN завершился.	The OpenVPN process exited.
+Процессор	CPU
+Процессы	Processes
+Прошлый запуск	Last run
+Прошлый запуск ⟲	Last run ⟲
+Публичный ключ	Public key
+Пульт	Board
+Пульт пуст. Нажмите «Блок», чтобы добавить таблицу, график, плитку или кнопку.	The board is empty. Tap «Block» to add a table, chart, stat or button.
+Пульт — ваши собственные экраны: таблицы и графики из Prometheus (те же запросы, что в Grafana), 	Boards are your own screens: tables and charts from Prometheus (the same queries as in Grafana), 
+Пусто	Empty
+Пусто — добавьте блоки	Empty — add blocks
+Пусто. Добавьте команду или группу — группы работают как папки и могут быть вложенными.\n\n	Empty. Add a command or a group — groups work like folders and can be nested.\n\n
+Пусто. Шорткаты создаются кнопкой ★ вверху экрана сервера.	Empty. Shortcuts are created with the ★ button at the top of the server screen.
+Пусто. ⋮ → «Новый сценарий». Сценарий — это целый скрипт: диагностика, развёртывание, обслуживание. 	Empty. ⋮ → «New scenario». A scenario is a whole script: diagnostics, deployment, maintenance. 
+Пустой QR-код	Empty QR code
+Путь	Path
+Путь (если Prometheus не в корне)	Path (if Prometheus is not at the root)
+Путь или URL	Path or URL
+Путь к повторяющемуся элементу	Path to the repeating element
+Работает по подписке Claude. Нужны открытые порты 80 и 443 (для HTTPS).	Works with your Claude subscription. Ports 80 and 443 must be open (for HTTPS).
+Работает через SSH (и VPN сервера), пока Rackly запущен.	Works through SSH (and the server's VPN) while Rackly is running.
+Работает: Grafana 	Works: Grafana 
+Работает: целей сбора 	Works: scrape targets 
+Рабочий стол (VNC)	Desktop (VNC)
+Рабочий стол уже запущен (X11):\n  sudo apt install x11vnc\n  x11vnc -storepasswd\n  x11vnc -localhost -display :0 -forever -rfbauth ~/.vnc/passwd\n\n	A desktop is already running (X11):\n  sudo apt install x11vnc\n  x11vnc -storepasswd\n  x11vnc -localhost -display :0 -forever -rfbauth ~/.vnc/passwd\n\n
+Разблокировать	Unlock
+Разбор ответа	Response parsing
+Разрешить	Allow
+Разрешить VPN	Allow VPN
+Разрешить размещение (uncordon)	Allow scheduling (uncordon)
+Режим «dev tap» на Android не работает — нужен «dev tun».	«dev tap» mode doesn't work on Android — «dev tun» is needed.
+Резервная копия	Backup
+Релизы недоступны: репозиторий 	Releases unavailable: repository 
+Реплик	Replicas
+Рестарты	Restarts
+Рядов: 	Series: 
+С ключами и паролями (для себя)	With keys and passwords (for yourself)
+Сбросить	Reset
+Сейчас открыт VNC сервера «	VNC of server «
+Сейчас установлена 	Currently installed: 
+Секрет 	Secret 
+Секреты	Secrets
+Селектор	Selector
+Сервер	Server
+Сервер (SSH)	Server (SSH)
+Сервер OpenVPN не принял логин или пароль.	The OpenVPN server rejected the login or password.
+Сервер OpenVPN просит логин и пароль — укажите их в настройках сервера.	The OpenVPN server asks for a login and password — set them in the server settings.
+Сервер источника «	The server of source «
+Сервер не принял ключ. Проверьте пользователя и что публичный ключ есть в ~/.ssh/authorized_keys.	The server rejected the key. Check the user and that the public key is in ~/.ssh/authorized_keys.
+Сервер не пустил пользователя «	The server refused user «
+Сервер недоступен по адресу и порту из настроек.	The server is unreachable at the address and port from the settings.
+Сервер недоступен, диск или память почти заполнены, упали сервисы systemd, пропал пир WireGuard. Уведомление приходит, когда проблема появилась и когда исчезла.	Server unreachable, disk or memory almost full, systemd services failed, a WireGuard peer disappeared. A notification comes when a problem appears and when it's gone.
+Сервер ответил 	Server responded 
+Сервер ответил HTTP 	Server responded HTTP 
+Сервер, ключ и WireGuard-конфиг будут удалены из приложения. На самом сервере ничего не изменится.	The server, key and WireGuard config will be removed from the app. Nothing changes on the server itself.
+Серверов: 	Servers: 
+Серверы	Servers
+Серверы для Claude	Servers for Claude
+Сервис	Service
+Сервис 	Service 
+Сервис «	Service «
+Сервисы	Services
+Сертификат кластера указан путём к файлу — нужен kubeconfig со встроенным certificate-authority-data (kubectl config view --raw --minify).	The cluster certificate is given as a file path — a kubeconfig with embedded certificate-authority-data is needed (kubectl config view --raw --minify).
+Сертификат пользователя указан путём к файлу — экспортируйте: kubectl config view --raw --minify --flatten.	The user certificate is given as a file path — export it: kubectl config view --raw --minify --flatten.
+Сессия завершена	Session ended
+Сессия закрыта	Session closed
+Сеть	Network
+Сеть: порты и соединения	Network: ports and connections
+Система	System
+Сканер недоступен: 	Scanner unavailable: 
+Сканировать QR	Scan QR
+Скачиваю 	Downloading 
+Скачиваю…	Downloading…
+Скопировано	Copied
+Скопируйте текст и пришлите его — так ошибку можно быстро исправить.	Copy the text and send it — this way the error can be fixed quickly.
+Скрывать содержимое экрана	Hide screen content
+Следить	Follow
+Смотрю, что стоит на сервере…	Checking what's installed on the server…
+Сначала включите блокировку экрана в настройках телефона.	First turn on the screen lock in the phone settings.
+Сначала добавьте источник «Grafana»: адрес и токен сервисного аккаунта.	First add a «Grafana» source: address and service account token.
+Сначала добавьте кластер на вкладке Kubernetes.	First add a cluster on the Kubernetes tab.
+Сначала добавьте сервер	Add a server first
+Сначала задайте жёлтый или красный порог	Set a yellow or red threshold first
+Сначала напрямую, без VPN	Direct first, without VPN
+Сначала новые	Newest first
+Сначала старые	Oldest first
+Снова спрашивать после фона	Ask again after background
+Снять с паузы	Unpause
+События	Events
+Содержимое	Contents
+Соединение оборвалось — переподключаюсь…	Connection dropped — reconnecting…
+Соединение с подом закрыто	Connection to the pod closed
+Соединение с подом оборвалось: 	Connection to the pod dropped: 
+Соединения держатся, пока приложение свёрнуто	Connections stay up while the app is minimized
+Создан Job 	Job created 
+Создать	Create
+Создать новый ключ?	Create a new key?
+Состояние	State
+Состояние (проблемные сверху)	State (problems first)
+Сохранено	Saved
+Сохранено в «Загрузки»: 	Saved to «Downloads»: 
+Сохранено, служба перезапущена.\n\n	Saved, service restarted.\n\n
+Сохранить	Save
+Сохранить в «Загрузки»	Save to «Downloads»
+Сохранить копию	Save backup
+Сохраняю	Saving
+Спрашивать подтверждение	Ask for confirmation
+Спрашивать подтверждение (и отпечаток)	Ask for confirmation (and fingerprint)
+Спрашивать при запуске и после минуты в фоне. Шорткаты с подтверждением тоже потребуют отпечаток.	Ask at launch and after a minute in the background. Shortcuts with confirmation will also require a fingerprint.
+Сработавшие правила Grafana Alerting	Firing Grafana Alerting rules
+Сработавшие правила Prometheus (warning и critical)	Firing Prometheus rules (warning and critical)
+Статус	Status
+Стоп	Stop
+Сценарии	Scenarios
+Сценарии Rackly	Rackly scenarios
+Сценарий	Scenario
+Сценарий «	Scenario «
+ТБ	TB
+Таблица	Table
+Таблица (PromQL)	Table (PromQL)
+Таблица из API (JSON, CSV, XML — как Infinity)	Table from API (JSON, CSV, XML — like Infinity)
+Таблица из команды	Table from a command
+Таймаут 2 мин. sudo работает только без пароля (sudo -n). Свои кнопки — в шорткатах ★.	Timeout 2 min. sudo works only without a password (sudo -n). Your own buttons — in shortcuts ★.
+Текст	Text
+Текст колонками	Text in columns
+Текущий ключ в поле будет заменён. Если он нужен для входа на сервер — сначала установите новый ключ на сервер, потом сохраняйте.	The current key in the field will be replaced. If it's needed to sign in to the server — install the new key on the server first, then save.
+Тело	Body
+Тело запроса	Request body
+Терминал	Terminal
+Терминал (exec)	Terminal (exec)
+Терминал не рвётся при смене Wi-Fi/LTE и на слабом сигнале. На сервере нужен пакет mosh (sudo apt install mosh) и открытые UDP 60000–61000. 	The terminal doesn't drop when switching Wi-Fi/LTE or on a weak signal. The server needs the mosh package (sudo apt install mosh) and open UDP 60000–61000. 
+Терминал: 	Terminal: 
+Терминал: сессия оборвалась, переподключаюсь	Terminal: session dropped, reconnecting
+Тесты по источникам (как Infinity)	Tests by originator (like Infinity)
+Тесты по часам (API)	Tests per hour (API)
+Тип	Type
+Токен сервисного аккаунта	Service account token
+Только проблемные	Problems only
+Тот же .conf, что для приложения WireGuard	The same .conf as for the WireGuard app
+Туннель WireGuard закрыл соединение	The WireGuard tunnel closed the connection
+Туннель WireGuard не ответил	The WireGuard tunnel did not respond
+Туннель WireGuard не поднят	The WireGuard tunnel is not up
+Туннель работает (рукопожатие 	The tunnel works (handshake 
+Туннель работает, но адрес 	The tunnel works, but the address 
+У блока не выбран источник данных — откройте ✎ и выберите	The block has no data source — open ✎ and choose one
+У вас последняя версия.	You have the latest version.
+У панели нет запросов	The panel has no queries
+У сервиса «	The service «
+Убрать колонку	Remove column
+Уведомления о сработавших правилах Prometheus и Grafana (включаются в источнике Пульта) 	Notifications about firing Prometheus and Grafana rules (enabled in a Board source) 
+Уведомлять об алертах	Notify about alerts
+Уведомлять при выходе за порог	Notify when crossing a threshold
+Удалится только kubeconfig из приложения, кластер не изменится.	Only the kubeconfig is removed from the app; the cluster won't change.
+Удалить	Delete
+Удалить «	Delete «
+Удалить блок	Delete block
+Удалить вместе с подами	Delete together with pods
+Удалить под	Delete pod
+Удалить под сразу, без ожидания?	Delete the pod right away, without waiting?
+Удалить пульт	Delete board
+Удалить пульт «	Delete board «
+Удалить сервер?	Delete server?
+Удалить сразу	Delete right away
+Удалить сразу (без ожидания)	Delete right away (no waiting)
+Удалённый рабочий стол	Remote desktop
+Укажите адрес сервера внутри WireGuard (обычно 10.x.x.1).	Set the server address inside WireGuard (usually 10.x.x.1).
+Упавшие сервисы	Failed services
+Управление	Manage
+Успешно 	Succeeded 
+Успешных тестов (из Grafana)	Successful tests (from Grafana)
+Установить	Install
+Установить на 	Install on 
+Установить на сервер	Install on the server
+Установка	Installation
+Установлена версия 	Installed version 
+Файл не открылся	The file did not open
+Файл скачан	File downloaded
+Файл слишком большой	The file is too large
+Файлы	Files
+Фильтр	Filter
+Фоновая проверка	Background check
+Фоновый мониторинг	Background monitoring
+Хост	Host
+Хост не найден. Проверьте адрес.	Host not found. Check the address.
+Хранится в зашифрованном виде.	Stored encrypted.
+Часть имени	Part of the name
+Через WireGuard 	Via WireGuard 
+Через WireGuard адрес 	Via WireGuard the address 
+Через WireGuard не удалось подключиться к 	Could not connect via WireGuard to 
+Через mosh — для плохой связи	Through mosh — for bad connections
+Через «	Via «
+Через другой сервер (бастион)	Through another server (bastion)
+Через сервер 	Via server 
+Число: 	Number: 
+Чтение	Read
+Что горит сейчас	What's firing now
+Что добавить?	What to add?
+Шорткаты	Shortcuts
+Шорткаты Rackly	Rackly shortcuts
+Шрифт крупнее	Larger font
+Шрифт мельче	Smaller font
+Экран	Screen
+Экран (VNC / веб)	Screen (VNC / web)
+Это не kubeconfig	This is not a kubeconfig
+Это не код шорткатов Rackly	This is not a Rackly shortcut code
+Это не резервная копия Rackly	This is not a Rackly backup
+Это публичный ключ (.pub). Нужен приватный — файл с тем же именем, но без .pub.	This is a public key (.pub). A private one is needed — the file with the same name without .pub.
+Ядро	Kernel
+авто	auto
+адрес сервиса в кластере (…svc.cluster.local) приложение распознает само.	an in-cluster service address (…svc.cluster.local) is recognized automatically.
+байты	bytes
+время	time
+все	all
+все серверы (	all servers (
+все числовые	all numeric
+всего: ↓	total: ↓
+выполняется · 	running · 
+выполняется — нажмите, чтобы смотреть вывод	running — tap to see the output
+график	chart
+группа · команд: 	group · commands: 
+да	yes
+да/нет	yes/no
+демо-метрики	demo metrics
+демо-ответы	demo responses
+демо-режим	demo mode
+демо: 	demo: 
+диск 	disk 
+если задан	if set
+ждёт: 	waiting: 
+за выводом	for output
+завершён, код 	finished, code 
+завершён: 	finished: 
+запуск на 	run on 
+значение	value
+значение 	value 
+и о блоках Пульта за порогами (переключатель в блоке). Проверяются вместе с фоновой проверкой серверов.	and about Board blocks past thresholds (switch in the block). Checked together with the background server check.
+из Grafana	from Grafana
+имя	name
+как	as
+как в Grafana	as in Grafana
+как в ssh ИМЯ@сервер	as in ssh NAME@server
+ключ 	key 
+код выхода 	exit code 
+колонок 	columns 
+контейнер	container
+макс	max
+максимум	maximum
+мин	min
+минимум	minimum
+мс	ms
+на 	on 
+на сервере, обычно 5900	on the server, usually 5900
+найдётся сама (time, timestamp…)	detected automatically (time, timestamp…)
+напрямую	direct
+напрямую, без VPN	direct, without VPN
+не разобрать: 	cannot parse: 
+не удалось	failed
+недоступен: 	unreachable: 
+нет данных	no data
+ни разу не подключался	never connected
+обновлено 	updated 
+остановлен	stopped
+ответ скрипту (y, пароль…)	answer to the script (y, password…)
+ошибка	error
+ошибка в kubeconfig	error in kubeconfig
+память занята на 	memory used at 
+папка · команд: 	folder · commands: 
+пароль	password
+первая числовая	first numeric
+первое	first
+пир 	peer 
+плитка	stat
+плитки-показатели, таблицы из вывода команд и кнопки, которые запускают команду сразу на нескольких серверах.	stat tiles, tables from command output and buttons that run a command on several servers at once.
+подтверждение	confirmation
+показано 	shown 
+последнее	last
+приложение проверит доступ к каждому серверу.	the app will check access to each server.
+работает	running
+работает с 	running since 
+рукопожатие 	handshake 
+ряд	series
+с включённым «Сначала напрямую» по внутреннему IP подключится без VPN.	with «Direct first» enabled it connects without VPN via the internal IP.
+свои команды для серверов	your own commands for servers
+секунды	seconds
+сервер, где установлен rackly-mcp	the server where rackly-mcp is installed
+серверы не выбраны	no servers selected
+скачанная версия не новее установленной	the downloaded version is not newer than the installed one
+скачивание: HTTP 	download: HTTP 
+сразу	right away
+среднее	average
+строк	rows
+строка	row
+сумма	sum
+таблица	table
+упал сервис 	service failed 
+файл повреждён — скачайте ещё раз	the file is damaged — download it again
+через 	via 
+через WireGuard	via WireGuard
+через sudo	with sudo
+число	number
+число строк	row count
+это не JSON: 	not JSON: 
+это не Rackly (	this is not Rackly (
+• Если root: на сервере вход root может быть запрещён (PermitRootLogin).	• If root: root login may be disabled on the server (PermitRootLogin).
+• Имя пользователя должно быть то же, что вы пишете на компьютере: ssh ИМЯ@сервер. Ключ лежит в authorized_keys именно этого пользователя.\n	• The user name must be the same as on your computer: ssh NAME@server. The key is in that user's authorized_keys.\n
+• Сверьте ключ: на компьютере выполните ssh-keygen -lf ~/.ssh/id_ed25519.pub (или id_rsa.pub) — отпечаток должен совпасть.\n	• Compare the key: on your computer run ssh-keygen -lf ~/.ssh/id_ed25519.pub (or id_rsa.pub) — the fingerprint must match.\n
+…и ещё 	…and 
+⌨ Клавиши	⌨ Keys
+⌨ Нажмите сюда или на терминал, чтобы печатать	⌨ Tap here or on the terminal to type
+⌨ Печатайте — символы сразу уходят в терминал, ⏎ — Enter	⌨ Type — characters go straight to the terminal, ⏎ — Enter
+⌨ Скрыть	⌨ Hide
+▣ В окно	▣ To window
+▶ Запустить	▶ Run
+● в реальном времени	● live
+● демо.service — пример\n     Active: active (running) since Sun 2026-12-13 14:02:11 UTC; 3h ago	● demo.service — example\n     Active: active (running) since Sun 2026-12-13 14:02:11 UTC; 3h ago
+● недоступен · 	● unreachable · 
+★ Шорткаты	★ Shortcuts
+☸ Сервис в кластере	☸ Service in cluster
+✓ Время строк	✓ Row time
+✓ Подключено 	✓ Connected 
+✓ Решено: 	✓ Resolved: 
+✓ ключ добавлен (	✓ key added (
+✕ Отключить	✕ Disconnect
+✗ Не удалось прочитать файл: 	✗ Could not read the file: 
+✗ Разрешите VPN и нажмите ещё раз	✗ Allow VPN and tap again
+⤢ Вписать	⤢ Fit
+\n\napt-get upgrade, конфиги сохраняются как есть.	\n\napt-get upgrade, configs are kept as they are.
+\n\nСерверы будут недоступны пару минут.	\n\nThe servers will be unavailable for a couple of minutes.
+ (нажатие на строку — отметить)	 (tap a line to mark it)
+ · нужна перезагрузка	 · reboot required
+ · ревизия 	 · revision 
+ без metadata	 without metadata
+ без metadata.name	 without metadata.name
+ в 	 in 
+ для региона 	 for region 
+ дн.	 d.
+ дн. при нынешнем росте	 d. at the current growth
+ к ревизии 	 to revision 
+ создан с вашими ключами и sudo. Переключить Rackly на него? 	 was created with your keys and sudo. Switch Rackly to it? 
+ — проверьте токен и его права. 	 — check the token and its permissions. 
+ — сначала настройте ключ в Rackly	 — set up a key in Rackly first
+ — сначала создайте пользователя	 — create a user first
+%, в среднем 	%, average 
+%, макс 	%, max 
+(слишком большой объект для сравнения)	(object too large to compare)
++ (новый объект)\n	+ (new object)\n
++ Аккаунт хостинга	+ Hosting account
+, из них безопасности: 	, security: 
+. Выйти из rescue — в панели провайдера (unrescue).	. Leave rescue in the provider panel (unrescue).
+/etc/crontab и /etc/cron.d	/etc/crontab and /etc/cron.d
+6 ч	6 h
+: сейчас 	: now 
+== Готово	== Done
+API-токен Proxmox: Datacenter → Permissions → API Tokens. Права VM.PowerMgmt и VM.Audit. ID токена вида root@pam!rackly.	Proxmox API token: Datacenter → Permissions → API Tokens. VM.PowerMgmt and VM.Audit permissions. Token ID like root@pam!rackly.
+Helm-релизов не найдено	No Helm releases found
+Helm-релизы	Helm releases
+ID каталога (folderId)	Folder ID (folderId)
+ID токена	Token ID
+Keystone не вернул токен	Keystone returned no token
+OAuth-токен Яндекс ID (oauth.yandex.ru → токен для Yandex Cloud) или JSON авторизованного ключа сервисного аккаунта с ролью compute.operator. ID каталога — в консоли рядом с названием каталога.	A Yandex ID OAuth token (oauth.yandex.ru → token for Yandex Cloud) or the JSON of a service account authorized key with the compute.operator role. The folder ID is in the console next to the folder name.
+OAuth-токен или JSON ключа	OAuth token or key JSON
+OpenStack (другой)	OpenStack (other)
+Rackly сначала проверяет конфиг sshd (sshd -t), поэтому сломать вход опечаткой нельзя. Текущая SSH-сессия не рвётся.	Rackly checks the sshd config first (sshd -t), so a typo can't break sign-in. The current SSH session stays open.
+Rescue включён, сервер перезагружается в него. Вход: ssh root@	Rescue enabled, the server is rebooting into it. Sign in: ssh root@
+Rescue-режим	Rescue mode
+TLS-секреты	TLS secrets
+fail2ban не установлен	fail2ban is not installed
+fail2ban — блокировать подбор паролей	fail2ban — block password guessing
+mosh — терминал для плохой связи	mosh — terminal for bad connections
+systemd-таймеры	systemd timers
+ufw выключен	ufw is disabled
+}, пароль: 	}, password: 
+Автообновления безопасности	Automatic security updates
+Автообновления безопасности не включены	Automatic security updates are not enabled
+Аккаунт хостинга	Hosting account
+Аудит	Audit
+Базовая защита свежей Ubuntu. Скрипт показывается перед запуском, нужен root или sudo без пароля.	Basic protection for a fresh Ubuntu. The script is shown before running; root or passwordless sudo is needed.
+Без изменений	No changes
+В каталоге Keystone нет сервиса compute	The Keystone catalog has no compute service
+В тексте нет объектов Kubernetes	The text has no Kubernetes objects
+Включить	Power on
+Внизу — результат последнего запуска службы каждого таймера.	Below — the result of the last run of each timer's service.
+Всё обновлено	Everything is up to date
+Вход root запрещён — без переключения Rackly больше не войдёт.	Root login is disabled — without switching Rackly won't be able to sign in.
+Вход root по паролю разрешён — включите только ключи	Root login with a password is allowed — use keys only
+Вход по паролю разрешён — подбор паролей возможен	Password login is allowed — password guessing is possible
+Вход только по ключу (выключить пароли)	Key-only login (disable passwords)
+Входить как 	Sign in as 
+Вывод	Output
+Выключить	Power off
+Выполняю на 	Running on 
+Данные из openrc.sh: OS_AUTH_URL (v3), OS_USERNAME, OS_PASSWORD, OS_USER_DOMAIN_NAME, OS_PROJECT_ID, OS_REGION_NAME.	Values from openrc.sh: OS_AUTH_URL (v3), OS_USERNAME, OS_PASSWORD, OS_USER_DOMAIN_NAME, OS_PROJECT_ID, OS_REGION_NAME.
+Диск	Disk
+Диск заполнится примерно через 	The disk will be full in about 
+Домен пользователя	User domain
+Домены	Domains
+Домены проверяются с телефона, Let's Encrypt — в /etc/letsencrypt на серверах, в Kubernetes — секреты типа TLS. 	Domains are checked from the phone, Let's Encrypt — in /etc/letsencrypt on servers, in Kubernetes — TLS secrets. 
+Если Proxmox в домашней сети — через SSH-туннель сервера:	If Proxmox is on your home network — through a server's SSH tunnel:
+Жёсткий сброс	Hard reset
+Закладок: 	Bookmarks: 
+Запретить вход root	Disable root login
+Изменить файл	Edit file
+Имя пользователя	User name
+Исправить можно мастером на вкладке «Настройка».	Fix it with the wizard on the «Setup» tab.
+Истекает через 	Expires in 
+История	History
+Истёк	Expired
+Итог	Summary
+Как kubectl apply: можно несколько документов через ---. Сначала Rackly покажет, что изменится (dry-run на сервере), потом применит.	Like kubectl apply: several documents separated by ---. Rackly first shows what will change (server dry-run), then applies.
+Как в системе	System default
+Как выдернуть шнур: несохранённые данные на сервере могут пропасть. Используйте, если обычная перезагрузка не помогла.	Like pulling the plug: unsaved data on the server may be lost. Use it if a normal reboot didn't help.
+Кластер не знает 	The cluster doesn't know 
+Ключ: Account → API, включите API и разрешите доступ с вашего IP (или со всех).	Key: Account → API, enable the API and allow access from your IP (or all).
+Когда сервер завис и не отвечает по SSH — перезагрузить, сбросить питание, загрузить rescue или открыть консоль через API хостинга. 	When a server hangs and doesn't answer SSH — reboot, power-cycle, boot rescue or open the console via the hosting API. 
+Команда отправлена	Command sent
+Команда уйдёт в API 	The command goes to the API of 
+Консоль	Console
+Консоль открывается только в панели провайдера	The console opens only in the provider panel
+Копится: точка раз в 5 минут, пока открыт экран или работает фоновая проверка. Здесь появятся графики за сутки и неделю.	Collecting: a point every 5 minutes while the screen is open or the background check runs. Day and week charts will appear here.
+Лог консоли	Console log
+Логи по серверам	Logs across servers
+Логин и пароль VK Cloud, Project ID — в настройках проекта → «Доступ по API». Включите там доступ по API (нужна 2FA).	VK Cloud login and password, Project ID — in project settings → «API access». Enable API access there (2FA required).
+Мало данных за этот период	Not enough data for this period
+Машины сами связываются с серверами Rackly по IP или имени.	Machines are matched to Rackly servers by IP or name automatically.
+Настройка	Setup
+Настройка сервера 	Server setup 
+Не поддерживается	Not supported
+Не удалось прочитать настройки sshd (нужен root или sudo без пароля)	Could not read sshd settings (root or passwordless sudo needed)
+Неизвестный провайдер	Unknown provider
+Нет Docker Compose v2 (docker compose). Установите docker-compose-plugin.	No Docker Compose v2 (docker compose). Install docker-compose-plugin.
+Неудачные входы за сутки (по IP)	Failed logins in 24 h (by IP)
+Ничего не найдено. Добавьте домены кнопкой «Домены».	Nothing found. Add domains with the «Domains» button.
+Обновить все (	Update all (
+Обновить образы	Pull images
+Обновить пакеты?	Update packages?
+Обновление пакетов	Package update
+Обновлений: 	Updates: 
+Обновления пакетов	Package updates
+Откат делает сам helm — на сервере, где он установлен и настроен на этот кластер. Выберите сервер:	Rollback is done by helm itself — on a server where it's installed and configured for this cluster. Choose a server:
+Откатить	Roll back
+Откатить 	Roll back 
+Открытые порты	Open ports
+Открыть консоль в браузере	Open the console in a browser
+Отменено	Cancelled
+Ошибка в файле, ничего не изменено:\n	Error in the file, nothing changed:\n
+Ошибки	Errors
+Пакет WireGuard	WireGuard package
+Пауза	Pause
+Перезагрузить нуждающиеся (	Reboot those that need it (
+Перезагрузить?	Reboot?
+Перезагрузка	Reboot
+Перезагрузка отправлена	Reboot sent
+Переключить	Switch
+По одному в строке, можно с портом	One per line, a port is allowed
+Показать изменения	Show changes
+Показать скрипт	Show script
+Пользователь 	User 
+Последние входы	Recent logins
+Предупреждать за 14 дней (и о сертификатах серверов и кластеров)	Warn 14 days ahead (including server and cluster certificates)
+Применить YAML	Apply YAML
+Проверить и применить	Check and apply
+Продолжить	Continue
+Работает: машин 	Works: machines 
+Расписания	Schedules
+Ревизия 	Revision 
+Регион (необязательно)	Region (optional)
+Русский	Русский
+Самоподписанный сертификат	Self-signed certificate
+Связано с «	Linked to «
+Связать	Link
+Секрет токена	Token secret
+Сервер Rackly для этой машины	Rackly server for this machine
+Сервер выключится и перестанет отвечать, пока его не включат.	The server will power off and stop responding until it is powered on.
+Сервер для туннеля удалён	The tunnel server was deleted
+Сервер загружается в rescue. Пароль: 	The server is booting into rescue. Password: 
+Сервер перезагрузится в аварийную систему. Ваши диски можно будет подключить и починить.	The server will reboot into a recovery system. Your disks can be mounted and repaired.
+Сервисный пользователь Selectel с ролью на проект. Домен — номер аккаунта, Project ID и регион (например ru-9) — в панели облака.	A Selectel service user with a project role. Domain — the account number; Project ID and region (e.g. ru-9) — in the cloud panel.
+Сертификат 	Certificate 
+Сертификаты	Certificates
+Скрипт	Script
+Служба	Service
+Создать пользователя с sudo и вашими ключами	Create a user with sudo and your keys
+Списки пакетов берутся из кэша apt; «apt update» обновит их (нужен root или sudo без пароля).	Package lists come from the apt cache; «apt update» refreshes them (root or passwordless sudo needed).
+Стеков Compose нет	No Compose stacks
+Токен API	API token
+Токен: API → Personal access tokens, права Read и Write.	Token: API → Personal access tokens, Read and Write scopes.
+Токен: Cloud Console → проект → Security → API tokens → Read & Write.	Token: Cloud Console → project → Security → API tokens → Read & Write.
+Токен: панель → API и Terraform → Создать токен.	Token: panel → API and Terraform → Create token.
+Уведомление придёт за 14 дней, если включена фоновая проверка и алерты (Настройки → Алерты).	A notification comes 14 days ahead if the background check and alerts are on (Settings → Alerts).
+Укажите ID каталога (folderId)	Enter the folder ID (folderId)
+Укажите: 	Specify: 
+Фаервол ufw (открыть SSH 	ufw firewall (open SSH 
+Файл	File
+Фильтр по тексту	Filter by text
+Хостинг и облака	Hosting and clouds
+Язык / Language	Язык / Language
+Яндекс IAM	Yandex IAM
+выключен	off
+домен	domain
+имя службы, например nginx	service name, e.g. nginx
+истёк	expired
+мин час день месяц день_недели команда. Например: 0 3 * * * /usr/local/bin/backup.sh	min hour day month weekday command. Example: 0 3 * * * /usr/local/bin/backup.sh
+не настроены	not configured
+не установлен	not installed
+неделя	week
+нет	no
+обновляется…	updating…
+ошибки	errors
+перезагрузка…	rebooting…
+проверяю…	checking…
+путь, например /var/log/nginx/error.log	path, e.g. /var/log/nginx/error.log
+сутки	day
+▶ Смотреть	▶ Watch
+⚠ Диск заполнится меньше чем за сутки	⚠ The disk will be full in less than a day
+✓ Основные настройки в порядке	✓ Basic settings are fine
+✓ Применено: 	✓ Applied: 

@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- два «юнита» серверной стойки -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,35h36a4,4 0,0 1,4 4v10a4,4 0,0 1,-4 4h-36a4,4 0,0 1,-4 -4v-10a4,4 0,0 1,4 -4z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,57h36a4,4 0,0 1,4 4v10a4,4 0,0 1,-4 4h-36a4,4 0,0 1,-4 -4v-10a4,4 0,0 1,4 -4z" />
+    <!-- индикаторы -->
+    <path
+        android:fillColor="#1B6B52"
+        android:pathData="M39,44a3,3 0,1 0,6 0a3,3 0,1 0,-6 0z M39,66a3,3 0,1 0,6 0a3,3 0,1 0,-6 0z" />
+    <path
+        android:fillColor="#9BB8AD"
+        android:pathData="M52,42.5h17v3h-17z M52,64.5h17v3h-17z" />
+</vector>

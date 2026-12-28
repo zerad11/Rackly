@@ -1,0 +1,94 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<link rel="stylesheet" href="xterm.css">
+<style>
+  html, body { margin: 0; height: 100%; background: #0d1117; overflow: hidden; }
+  #t { position: fixed; top: 4px; left: 4px; right: 2px; bottom: 2px; }
+</style>
+<script>
+  // Если скрипт терминала не запустится (старый WebView и т. п.), показать причину, а не пустой экран
+  window.onerror = function (msg, src, line) {
+    var text = 'Ошибка терминала: ' + msg + ' (' + (src || '').split('/').pop() + ':' + line + ')\n' + navigator.userAgent + '\n';
+    function show() {
+      var d = document.getElementById('err');
+      if (!d) {
+        d = document.body.appendChild(document.createElement('pre'));
+        d.id = 'err';
+        d.style.cssText = 'color:#ff7b72;font:12px monospace;white-space:pre-wrap;padding:8px;position:relative;z-index:9';
+      }
+      d.textContent += text;
+    }
+    if (document.body) show(); else document.addEventListener('DOMContentLoaded', show);
+  };
+</script>
+<script>
+  // Старые WebView (Android 10 без обновлений — Chrome 74): нет replaceChildren, а xterm рисует через него
+  [Element.prototype, DocumentFragment.prototype, Document.prototype].forEach(function (p) {
+    if (!p.replaceChildren) p.replaceChildren = function () {
+      while (this.lastChild) this.removeChild(this.lastChild);
+      if (arguments.length) this.append.apply(this, arguments);
+    };
+  });
+</script>
+<script src="xterm.js"></script>
+<script src="addon-fit.js"></script>
+<script src="addon-canvas.js"></script>
+</head>
+<body>
+<div id="t"></div>
+<script>
+  const term = new Terminal({
+    fontSize: 13,
+    fontFamily: 'monospace',
+    cursorBlink: false,
+    scrollback: 5000,
+    theme: { background: '#0d1117', foreground: '#e6edf3', cursor: '#7fd1ae', selectionBackground: '#33415588' },
+  });
+  const fit = new FitAddon.FitAddon();
+  term.loadAddon(fit);
+  term.open(document.getElementById('t'));
+  // Рисуем через canvas: DOM-отрисовка на старых WebView (Chrome 74) теряет буквы
+  try { term.loadAddon(new CanvasAddon.CanvasAddon()); } catch (e) { console.log('canvas renderer: ' + e); }
+
+  // Клавиатуру ведёт само приложение (своё поле ввода + доп. клавиши), а xterm только рисует.
+  // Ответы терминала на запросы сервера (onData) при этом продолжают уходить на сервер.
+  const ta = term.textarea;
+  if (ta) { ta.setAttribute('readonly', 'readonly'); ta.setAttribute('inputmode', 'none'); }
+
+  function b64ToBytes(b) {
+    const s = atob(b);
+    const a = new Uint8Array(s.length);
+    for (let i = 0; i < s.length; i++) a[i] = s.charCodeAt(i);
+    return a;
+  }
+  window.termWrite = (b) => term.write(b64ToBytes(b));
+  window.termReset = () => term.reset();
+  window.setFont = (size) => { term.options.fontSize = size; doFit(); };
+
+  // Стрелки/Home/End учитывают режим курсора приложения (vim, less, htop)
+  window.sendKey = (name, ctrl, alt) => {
+    const app = term.modes.applicationCursorKeysMode;
+    const mod = ctrl && alt ? 7 : ctrl ? 5 : alt ? 3 : 0;
+    const arrows = { up: 'A', down: 'B', right: 'C', left: 'D', home: 'H', end: 'F' };
+    let seq = '';
+    if (arrows[name]) seq = mod ? '\x1b[1;' + mod + arrows[name] : (app ? '\x1bO' : '\x1b[') + arrows[name];
+    else if (name === 'pgup') seq = mod ? '\x1b[5;' + mod + '~' : '\x1b[5~';
+    else if (name === 'pgdn') seq = mod ? '\x1b[6;' + mod + '~' : '\x1b[6~';
+    if (seq) Android.send(seq);
+  };
+
+  function doFit() {
+    try { fit.fit(); } catch (e) {}
+    Android.resize(term.cols, term.rows);
+  }
+  term.onData((d) => Android.send(d));
+  term.onBinary((d) => Android.send(d));
+  document.getElementById('t').addEventListener('click', () => Android.tap());
+  window.addEventListener('resize', () => setTimeout(doFit, 30));
+  setTimeout(() => { doFit(); Android.ready(term.cols, term.rows); }, 60);
+</script>
+</body>
+</html>

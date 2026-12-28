@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Rackly</string>
+    <string name="widget_desc">Состояние серверов: CPU, память, диск и проблемы</string>
+</resources>
