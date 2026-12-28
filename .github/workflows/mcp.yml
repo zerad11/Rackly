@@ -1,0 +1,63 @@
+name: rackly-mcp
+
+on:
+  push:
+    branches: [mcp]
+    paths: ['server/rackly-mcp/**', '.github/workflows/mcp.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: server/rackly-mcp
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.24'
+
+      - name: Install ssh client and shellcheck
+        run: sudo apt-get install -y -q openssh-client shellcheck
+
+      - name: Vet and test
+        run: |
+          test -z "$(gofmt -l .)" || { gofmt -l .; exit 1; }
+          go vet ./...
+          go test -count=1 ./...
+          shellcheck -S warning install.sh
+
+      - name: Build
+        run: |
+          V="0.1.${{ github.run_number }}"
+          mkdir -p dist/rackly-mcp
+          for a in amd64 arm64; do
+            CGO_ENABLED=0 GOOS=linux GOARCH=$a go build -trimpath -ldflags "-s -w -X main.version=$V" -o dist/rackly-mcp/rackly-mcp-linux-$a .
+          done
+          cp install.sh README.md dist/rackly-mcp/
+          chmod +x dist/rackly-mcp/install.sh dist/rackly-mcp/rackly-mcp-linux-*
+          tar -C dist -czf dist/rackly-mcp.tar.gz rackly-mcp
+          (cd dist && sha256sum rackly-mcp.tar.gz > rackly-mcp.tar.gz.sha256)
+          ./dist/rackly-mcp/rackly-mcp-linux-amd64 version
+          echo "V=$V" >> "$GITHUB_ENV"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rackly-mcp
+          path: server/rackly-mcp/dist/rackly-mcp.tar.gz
+
+      # Отдельный предрелиз с постоянной ссылкой; releases/latest остаётся за APK.
+      - name: Publish prerelease mcp-latest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete mcp-latest --yes --cleanup-tag 2>/dev/null || true
+          gh release create mcp-latest dist/rackly-mcp.tar.gz dist/rackly-mcp.tar.gz.sha256 \
+            --target "${{ github.sha }}" --prerelease --latest=false \
+            --title "rackly-mcp $V" \
+            --notes "Коннектор Claude для серверов. Установка: распакуйте на сервере и выполните sudo ./rackly-mcp/install.sh — подробности в README внутри архива."
